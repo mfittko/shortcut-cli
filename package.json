@@ -1,6 +1,6 @@
 {
     "name": "@shortcut-cli/shortcut-cli",
-    "version": "5.0.0",
+    "version": "5.0.1",
     "description": "A community-driven command line tool for viewing, creating, and updating shortcut.com",
     "keywords": [
         "shortcut",
@@ -64,6 +64,6 @@
         "source-map-support": "0.5.21",
         "tsdown": "0.21.1",
         "typescript": "5.9.3",
-        "vitest": "4.1.0"
+        "vitest": "4.1.11"
     }
 }
